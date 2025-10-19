@@ -15,7 +15,7 @@ make all
 
 Other available options:
     
-    make rebuild -  rebuild the library
+    make rebuild - rebuild the library
 
     make clean - remove all extra files
 
