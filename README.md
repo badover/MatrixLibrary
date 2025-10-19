@@ -1,5 +1,4 @@
 Make your own to work with matrices! Supports all the possible operations with matrices. 
-
 To make library (.a and .o) use "make all".
 
 Other options:
