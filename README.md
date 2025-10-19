@@ -1,16 +1,30 @@
-Make your own to work with matrices! Supports all the possible operations with matrices. 
-To make library (.a and .o) use "make all".
+# Matrix Library
 
-Other options:
+Make your own library to work with **matrices**!  
+Supports all possible operations with matrices.
 
-make rebuild - rebuild the library;
+---
 
-make clean - clean all extra files;
+## Build Instructions
 
-make build - build from scratch;
+To build the library files (`.a` and `.o`), use:
 
-make test - start tests;
+```bash
+make all
+```
 
-make gcov_report;
+Other available options:
+    
+    make rebuild -  rebuild the library
 
-make clang-check: check on c-lang format (to make c-lang format use "make clang-format".
+    make clean - remove all extra files
+
+    make build - build from scratch
+
+    make test - run tests
+
+    make gcov_report - generate code coverage report
+
+    make clang-check - check code formatting
+
+    make clang-format - format code according to C style
